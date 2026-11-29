@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:redstone"
+    },
+    "title": {
+      "translate": "adv.lunarcurse.blood_moon.title"
+    },
+    "description": {
+      "translate": "adv.lunarcurse.blood_moon.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "lunarcurse:first_blood",
+  "rewards": {
+    "experience": 100
+  }
+}

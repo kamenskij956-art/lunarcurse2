@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "PP",
+    "PP"
+  ],
+  "key": {
+    "S": {
+      "item": "lunarcurse:silver_ingot"
+    },
+    "P": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "result": {
+    "id": "lunarcurse:hunters_table",
+    "count": 1
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "lunarcurse:alpha_fang"
+    },
+    "title": {
+      "translate": "adv.lunarcurse.alpha_slayer.title"
+    },
+    "description": {
+      "translate": "adv.lunarcurse.alpha_slayer.desc"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "lunarcurse:werewolf_alpha"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "parent": "lunarcurse:blood_moon",
+  "rewards": {
+    "experience": 300
+  }
+}

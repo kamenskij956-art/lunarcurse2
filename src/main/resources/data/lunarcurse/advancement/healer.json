@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "lunarcurse:antidote"
+    },
+    "title": {
+      "translate": "adv.lunarcurse.healer.title"
+    },
+    "description": {
+      "translate": "adv.lunarcurse.healer.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "craft": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "lunarcurse:antidote"
+      }
+    }
+  },
+  "parent": "lunarcurse:priest_deal"
+}

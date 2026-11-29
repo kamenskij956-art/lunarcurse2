@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "id": "lunarcurse:holy_cross"
+    },
+    "title": {
+      "translate": "adv.lunarcurse.root.title"
+    },
+    "description": {
+      "translate": "adv.lunarcurse.root.desc"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

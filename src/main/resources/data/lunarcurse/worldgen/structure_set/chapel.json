@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "lunarcurse:chapel",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 28,
+    "separation": 12,
+    "salt": 1481516134
+  }
+}

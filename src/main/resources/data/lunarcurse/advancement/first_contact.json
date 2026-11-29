@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "lunarcurse:werewolf_spawn_egg"
+    },
+    "title": {
+      "translate": "adv.lunarcurse.first_contact.title"
+    },
+    "description": {
+      "translate": "adv.lunarcurse.first_contact.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "hit": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "#lunarcurse:werewolves"
+          }
+        }
+      }
+    }
+  },
+  "parent": "lunarcurse:root"
+}

@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "lunarcurse:antidote"
+    },
+    "title": {
+      "translate": "adv.lunarcurse.purified.title"
+    },
+    "description": {
+      "translate": "adv.lunarcurse.purified.desc"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "lunarcurse:cursed",
+  "rewards": {
+    "experience": 50
+  }
+}

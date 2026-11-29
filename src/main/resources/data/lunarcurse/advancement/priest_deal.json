@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "lunarcurse:holy_water_bottle"
+    },
+    "title": {
+      "translate": "adv.lunarcurse.priest_deal.title"
+    },
+    "description": {
+      "translate": "adv.lunarcurse.priest_deal.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": "lunarcurse:holy_water_bottle"
+        }
+      }
+    }
+  },
+  "parent": "lunarcurse:root"
+}

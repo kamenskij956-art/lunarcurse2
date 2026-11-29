@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    "SSS"
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "S": {
+      "item": "lunarcurse:silver_ingot"
+    }
+  },
+  "result": {
+    "id": "lunarcurse:werewolf_trap",
+    "count": 1
+  }
+}

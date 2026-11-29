@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "lunarcurse:holy_cross"
+    },
+    "title": {
+      "translate": "adv.lunarcurse.holy_arsenal.title"
+    },
+    "description": {
+      "translate": "adv.lunarcurse.holy_arsenal.desc"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lunarcurse:holy_cross"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "lunarcurse:silver_age"
+}
