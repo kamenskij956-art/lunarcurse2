@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "lunarcurse:block/werewolf_trap"
+  }
+}
